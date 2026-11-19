@@ -2,7 +2,9 @@
 
 Griffin Hub tunes Linux for gaming, fixes hardware, and sets up Windows games through Proton.
 
-![Griffin Hub](images/dashboard.png)
+<img width="512" height="512" alt="griffinhub" src="https://github.com/user-attachments/assets/3bde18b9-f7af-4018-b8e0-2bf09ea8d629" />
+
+
 
 ## Pages
 * [Installation](Installation) — AppImage, .deb, .rpm, Arch, source
