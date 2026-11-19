@@ -1,17 +1,5 @@
 # Installation
 
-Pick **one** of the formats below. All of them install the same application (version 2.0.0).
-
-| Format | Best for | Needs |
-|---|---|---|
-| [AppImage](#appimage) | Any modern x86_64 distro, no install | glibc 2.34+ |
-| [.deb](#deb-debian-ubuntu-mint-pop_os) | Debian, Ubuntu and derivatives | apt |
-| [.rpm](#rpm-fedora-opensuse) | Fedora, openSUSE | dnf / zypper |
-| [Arch PKGBUILD](#arch-linux-pkgbuild) | Arch, Manjaro, EndeavourOS, CachyOS | makepkg |
-| [From source](#from-source) | Developers, other distros | Python 3.10+, PyQt6, requests |
-
-Every format needs a **PolicyKit authentication agent** running in your session (every desktop environment has one) — Griffin Hub asks for administrator rights through it.
-
 ## Verify your download
 Each release ships a `SHA256SUMS` file:
 ```bash
