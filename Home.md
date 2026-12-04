@@ -10,6 +10,7 @@ Griffin Hub tunes Linux for gaming, fixes hardware, and sets up Windows games th
 * [Installation](Installation) — AppImage, .deb, .rpm, Arch, source
 * [Getting Started](Getting-Started) — a tour of the app and what to do first
 * [Supported Distros](Supported-Distros) — what works where, with a feature matrix
+* [Supported Drivers](Supported-Drivers) — controller and Wi-Fi driver options
 * [Troubleshooting](Troubleshooting) · [FAQ](FAQ) 
 
 More feature and developer pages are being written.
