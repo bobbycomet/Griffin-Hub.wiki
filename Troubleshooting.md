@@ -59,3 +59,28 @@ That is intentional: your distribution does not package that option. The row say
 
 ## Start over
 Close Griffin Hub and remove `~/.local/share/griffinhub/settings.json` to reset settings. See Files and Paths.
+
+## Game freezes when starting
+
+Some games may freeze during startup when running through Proton. Certain Unreal Engine titles are known to encounter launch issues that can sometimes be resolved by running the game through Gamescope.
+
+Try adding the following to the game's Steam launch options:
+
+```bash
+STEAM_COMPAT_MOUNTS=/home/USER/.steam:/home/USER/.steam/debian-installation:/mnt/sdc1:/mnt/sdc1/SteamLibrary ENABLE_GAMESCOPE_WSI=0 SteamDeck=1 gamescope -w 1920 -h 1080 -W 1600 -H 900 -b -- %command% --disable-gpu --no-sandbox --disable-gpu-sandbox
+```
+
+**Important notes:**
+
+- Replace `/home/USER` with your actual home directory.
+- The mount paths shown above were used to test mounted-drive support with Petit Planet. If your game is installed on your main drive, your mount configuration will look different. You may not need the additional mount paths at all.
+- `ENABLE_GAMESCOPE_WSI=0` must appear **after the game location/mount configuration** and before the Gamescope command. The important part is that this environment variable is set before Gamescope starts.
+- The resolution parameters in this example configure Gamescope to use a 1920×1080 game resolution with a 1600×900 output resolution.
+- `-b` enables borderless mode.
+- The `--disable-gpu`, `--no-sandbox`, and `--disable-gpu-sandbox` arguments are passed to the game. These are not universal launch arguments and may need to be adjusted for individual titles.
+
+**Hoyoverse games:** This configuration may also work with Hoyoverse titles, provided you have a compatible Proton version and the necessary game-specific anti-cheat workarounds. Gamescope itself does not bypass anti-cheat requirements.
+
+This is a workaround for games that experience startup freezes or compatibility issues. It is not required for every Unreal Engine game or every Proton title.
+
+Mount support tested with petit planet.
